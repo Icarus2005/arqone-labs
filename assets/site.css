@@ -104,6 +104,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-stretch: 112%; font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
 .brand span { font-weight: 400; color: var(--muted); }
 .brand:hover { color: var(--ink); }
+.brand img { display: block; height: 44px; width: auto; }
 .arch { display: inline-block; width: 22px; height: 20px; border: 2.5px solid var(--accent); border-bottom: 0; border-radius: 12px 12px 0 0; }
 .nav { display: flex; align-items: center; gap: 28px; font-size: 15px; font-weight: 500; }
 .nav a[aria-current="page"] { color: var(--accent); box-shadow: inset 0 -2px 0 var(--accent); padding-bottom: 4px; }
@@ -170,6 +171,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .book-cover .d { font-size: 22px; line-height: 1.05; font-weight: 800; }
 
 .panel-dark { border: 1px solid var(--dark-line); padding: 36px; display: flex; flex-direction: column; gap: 16px; }
+.monogram img { width: 40px; height: 40px; }
 .monogram { width: 72px; height: 72px; flex: 0 0 72px; background: var(--grid); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-stretch: 112%; font-weight: 700; font-size: 22px; color: var(--muted); }
 .person { display: flex; gap: 20px; align-items: flex-start; padding-top: 24px; border-top: 1.5px solid var(--ink); }
 
@@ -225,6 +227,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .nav a { width: 100%; padding: 14px 0; border-bottom: 1px solid var(--grid); font-size: 17px; }
   .nav a[aria-current="page"] { box-shadow: none; }
   .header-tools .btn { display: none; }
+  .brand img { height: 34px; }
   .products { grid-template-columns: 1fr; }
   .product { padding-inline-end: 0; }
   .service-col { padding-inline-end: 0; }
