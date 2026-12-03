@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.0 120.0" width="120" height="120" role="img" aria-label="ArqOne Labs">
+  <title>ArqOne Labs</title>
+  <rect width="120" height="120" rx="26" fill="#0E1325"/>
+  <g transform="translate(21 20) scale(0.78)">
+    <mask id="cut-i" maskUnits="userSpaceOnUse" x="-10" y="-10" width="120" height="120">
+      <rect x="-10" y="-10" width="120" height="120" fill="#fff"/>
+      <path d="M1 79 C 28 60 58 46 99 46" fill="none" stroke="#000" stroke-width="16" stroke-linecap="round"/>
+    </mask>
+    <path d="M39 8 L61 8 L90 92 L70 92 L50 33 L30 92 L10 92 Z" fill="#F2F4FA" mask="url(#cut-i)"/>
+    <path d="M1 79 C 28 60 58 46 99 46" fill="none" stroke="#5B7CFF" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

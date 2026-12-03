@@ -12,17 +12,18 @@ This folder holds all cross-portfolio marketing assets, brand guidelines, campai
 
 ## What Lives Here
 
-### Brand Assets (`./`)
-- `ArqOne_Labs_Logo.png` — Full logo (mark + wordmark, square format, dark background)
-- `ArqOne_Labs_Logo_Horizontal.png` — Horizontal lockup (mark + wordmark side-by-side)
-- `design_philosophy.md` — The "Precision Flux" design philosophy behind the brand identity
+### Brand Assets (`assets/brand/`) — current identity (December 2026)
+- `arqone-labs-lockup.svg` / `arqone-labs-lockup-white.svg` — Horizontal lockup (symbol + "ArqOne" + "LABS") for light / dark backgrounds
+- `arqone-symbol.svg` / `arqone-symbol-white.svg` — Symbol alone: flat-top "A" without crossbar, crossed by an arc
+- `arqone-app-icon.svg` — Navy tile with white symbol (favicon, avatars, app icons); rasterised as `/favicon.gif`, `/favicon-32.png`, `/apple-touch-icon.png`
+- `og-image.svg` / `og-image.png` — 1200×630 social share image
+- Retired: the chrome/silver swoosh wordmark (`ArqOne Labs Logo.gif`) and the earlier teal "Precision Flux" identity (`design_philosophy.md` is historical)
 
 ### Brand Guidelines
-- Primary color: Electric Teal `#00DCD0` / `rgb(0, 220, 205)`
-- Background: Near-black `#08080C` / `rgb(8, 8, 12)`
-- Accent glow: Teal at reduced opacity for depth effects
-- Typography: Jura (headings/wordmark), Geist Mono (technical/labels)
-- Logo mark: Geometric "A" triangle with integrated vertical "One" bar and glowing vertex nodes
+- Ink: `#15171C`; paper background: `#F3F1EC`; navy (dark surfaces, app icon): `#0E1325`
+- Accent: cobalt `#2440C8` — the logo arc and the site accent are the same blue; on dark backgrounds the arc lifts to `#5B7CFF`
+- Typography: Inter Bold (wordmark), Archivo (site headings), Inter (body), IBM Plex Mono (labels, "LABS"), IBM Plex Sans Arabic (Arabic)
+- Logo use: lockup in site header and documents; symbol alone at small sizes and as the "A product of ArqOne Labs" endorsement mark; keep clear space of at least the arc's height around the logo
 
 ### Naming Rules
 - **ArqOne** — always one word, capital A and capital O. Never: Arqone, ARQONE, arq-one, Arq One
