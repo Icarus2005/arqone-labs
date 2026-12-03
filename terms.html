@@ -6,226 +6,48 @@
     <title>Terms & Conditions - ArqOne Labs</title>
     <meta name="description" content="ArqOne Labs Terms and Conditions. Read the terms governing your use of our website and services.">
     <link rel="canonical" href="https://arqonelabs.com/terms">
-    <link rel="icon" type="image/gif" href="favicon.gif">
+    <meta property="og:image" content="https://arqonelabs.com/assets/brand/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:site_name" content="ArqOne Labs">
+    <link rel="icon" type="image/svg+xml" href="/assets/brand/arqone-app-icon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <style>
-        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
-        :root {
-            --bg: #08080C;
-            --bg-elevated: #0E0E14;
-            --bg-card: #12121A;
-            --teal: #00DCD0;
-            --teal-dim: #00A89E;
-            --white: #F0F0F4;
-            --gray-100: #C8C8D0;
-            --gray-200: #9898A4;
-            --gray-300: #68687A;
-            --gray-400: #3A3A4A;
-            --border: rgba(255, 255, 255, 0.06);
-            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            --font-mono: 'JetBrains Mono', monospace;
-        }
-
-        html { scroll-behavior: smooth; }
-
-        body {
-            font-family: var(--font-sans);
-            background: var(--bg);
-            color: var(--gray-100);
-            line-height: 1.6;
-            overflow-x: hidden;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .grid-bg {
-            position: fixed;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background-image:
-                linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
-            background-size: 60px 60px;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .content { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; }
-
-        nav {
-            padding: 20px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: rgba(8, 8, 12, 0.7);
-            backdrop-filter: blur(24px);
-            -webkit-backdrop-filter: blur(24px);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .nav-logo {
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-logo img { height: 54px; width: auto; display: block; }
-
-        .nav-back {
-            font-size: 0.85rem;
-            color: var(--gray-200);
-            text-decoration: none;
-            font-weight: 400;
-            transition: color 0.3s;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .nav-back:hover { color: var(--teal); }
-
-        .nav-back svg {
-            width: 16px; height: 16px;
-            stroke: currentColor;
-            fill: none;
-            stroke-width: 2;
-        }
-
-        .page-main {
-            flex: 1;
-            padding: 80px 40px;
-            max-width: 800px;
-            margin: 0 auto;
-            width: 100%;
-        }
-
-        .page-badge {
-            font-family: var(--font-mono);
-            font-size: 0.75rem;
-            color: var(--teal);
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            margin-bottom: 20px;
-            padding: 6px 16px;
-            border: 1px solid rgba(0, 220, 205, 0.2);
-            border-radius: 20px;
-            background: rgba(0, 220, 205, 0.05);
-            display: inline-block;
-        }
-
-        .page-title {
-            font-size: clamp(2rem, 4.5vw, 2.8rem);
-            font-weight: 800;
-            color: var(--white);
-            letter-spacing: -0.03em;
-            margin-bottom: 12px;
-            line-height: 1.1;
-        }
-
-        .page-meta {
-            font-family: var(--font-mono);
-            font-size: 0.78rem;
-            color: var(--gray-300);
-            margin-bottom: 48px;
-            letter-spacing: 0.03em;
-        }
-
-        .legal-content h2 {
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--white);
-            margin: 40px 0 16px;
-            letter-spacing: -0.01em;
-        }
-
-        .legal-content h2:first-child { margin-top: 0; }
-
-        .legal-content p {
-            font-size: 0.95rem;
-            color: var(--gray-100);
-            line-height: 1.8;
-            font-weight: 300;
-            margin-bottom: 16px;
-        }
-
-        .legal-content a {
-            color: var(--teal-dim);
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .legal-content a:hover { color: var(--teal); }
-
-        footer {
-            border-top: 1px solid var(--border);
-            padding: 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1200px;
-            margin: 0 auto;
-            width: 100%;
-        }
-
-        .footer-left {
-            font-size: 0.8rem;
-            color: var(--gray-300);
-        }
-
-        .footer-left span { color: var(--gray-200); }
-
-        .footer-links {
-            display: flex;
-            gap: 24px;
-        }
-
-        .footer-links a {
-            font-size: 0.75rem;
-            color: var(--gray-300);
-            text-decoration: none;
-            transition: color 0.3s;
-            font-family: var(--font-mono);
-            letter-spacing: 0.03em;
-        }
-
-        .footer-links a:hover { color: var(--teal); }
-
-        .footer-right {
-            font-family: var(--font-mono);
-            font-size: 0.7rem;
-            color: var(--gray-400);
-            letter-spacing: 0.05em;
-        }
-
-        @media (max-width: 768px) {
-            nav { padding: 16px 20px; }
-            .page-main { padding: 60px 20px; }
-            footer { flex-direction: column; gap: 16px; text-align: center; }
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-    <div class="grid-bg"></div>
-
-    <div class="content">
-
-        <nav>
-            <a href="index.html" class="nav-logo"><img src="ArqOne%20Labs%20Logo.gif" alt="ArqOne Labs"></a>
-            <a href="index.html" class="nav-back">
-                <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
-                Back to Home
-            </a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="wrap">
+        <a class="brand" href="/" aria-label="ArqOne Labs home"><img src="/assets/brand/arqone-labs-lockup.svg" alt="ArqOne Labs" width="156" height="40"></a>
+        <nav class="nav" id="site-nav" aria-label="Main">
+            <a href="/work/">Work</a>
+            <a href="/services">Services</a>
+            <a href="/studio">Studio</a>
+            <a href="/blog/">Insights</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
         </nav>
+        <div class="header-tools">
+            <span class="lang" aria-label="Language"><a href="#main" lang="en" aria-current="page">EN</a> / <a href="/ar/" lang="ar" hreflang="ar">العربية</a></span>
+            <a class="btn btn--dark" href="https://calendly.com/piero-ainavigator" target="_blank" rel="noopener">Book a call</a>
+            <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu"><span></span></button>
+        </div>
+    </div>
+</header>
 
-        <main class="page-main">
-            <div class="page-badge">Legal</div>
-            <h1 class="page-title">Terms & Conditions</h1>
-            <p class="page-meta">Last updated: April 19, 2026</p>
-
-            <div class="legal-content">
+<main id="main">
+    <section class="border-b">
+        <div class="wrap" style="padding-top:72px;padding-bottom:56px">
+            <p class="eyebrow">Legal</p>
+            <h1 class="h-page">Terms & Conditions</h1>
+            <p class="m muted mt-s">Last updated: April 19, 2026</p>
+        </div>
+    </section>
+    <div class="wrap section">
+        <div class="prose">
                 <h2>1. Agreement to Terms</h2>
                 <p>By accessing or using the ArqOne Labs website (arqonelabs.com) and any of our associated platforms and services, you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, you should not use our website or services.</p>
 
@@ -260,19 +82,26 @@
                 <p>We reserve the right to modify these terms at any time. Changes will be posted on this page with an updated revision date. Your continued use of our website and services after modifications constitutes your acceptance of the updated terms.</p>
 
                 <h2>12. Contact</h2>
-                <p>If you have questions about these Terms and Conditions, please contact us at <a href="mailto:hello@arqonelabs.com">hello@arqonelabs.com</a> or through our <a href="contact.html">contact form</a>.</p>
+                <p>If you have questions about these Terms and Conditions, please contact us at <a href="mailto:hello@arqonelabs.com">hello@arqonelabs.com</a> or through our <a href="/contact">contact form</a>.</p>
             </div>
-        </main>
-
-        <footer>
-            <div class="footer-left" style="display:flex;align-items:center;gap:10px;"><img src="ArqOne%20Labs%20Logo.gif" alt="ArqOne Labs" style="height:24px;width:auto;"> - AI Platforms for the Modern Business</div>
-            <div class="footer-links">
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="terms.html">Terms & Conditions</a>
-            </div>
-            <div class="footer-right">&copy; 2026</div>
-        </footer>
-
     </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <div>
+            <a class="brand" href="/" aria-label="ArqOne Labs home"><img src="/assets/brand/arqone-labs-lockup.svg" alt="ArqOne Labs" width="156" height="40"></a>
+            <p class="body" style="margin-top:14px;font-size:15px">Applied AI studio for mid-size companies.</p>
+        </div>
+        <div><h2>Company</h2><ul><li><a href="/work/">Work</a></li><li><a href="/about">About</a></li><li><a href="/blog/">Insights</a></li><li><a href="/contact">Contact</a></li></ul></div>
+        <div><h2>Services</h2><ul><li><a href="/services#assess">Assess</a></li><li><a href="/services#build">Build</a></li><li><a href="/services#enable">Enable</a></li><li><a href="/ai-efficiency">AI Efficiency Framework</a></li><li><a href="https://ainavigator.info/" target="_blank" rel="noopener">AI Navigator ↗</a></li></ul></div>
+        <div><h2>Studio</h2><ul><li><a href="https://placepulse.io/" target="_blank" rel="noopener">PlacePulse ↗</a></li><li><a href="/studio#salesx">SalesX</a></li><li><a href="https://brandsprk.io/" target="_blank" rel="noopener">BrandSprk ↗</a></li><li><a href="https://plymio.com/" target="_blank" rel="noopener">Plymio ↗</a></li></ul></div>
+    </div>
+    <div class="footer-base">
+        <span>ArqOne Labs LLC-FZ · Meydan Free Zone, Dubai, UAE · <a href="mailto:hello@arqonelabs.com">hello@arqonelabs.com</a></span>
+        <span><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · © 2026 ArqOne Labs</span>
+    </div>
+</footer>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
