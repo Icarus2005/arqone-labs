@@ -1,0 +1,7 @@
+# Danish site pages retired Dec 2026 (articles under /da/blog/ remain)
+/da              /                301
+/da/             /                301
+/da/index.html   /                301
+/da/services.html /services       301
+/da/contact.html  /contact        301
+/da/ai-efficiency.html /ai-efficiency 301
