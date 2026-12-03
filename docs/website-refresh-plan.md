@@ -19,7 +19,8 @@ Represent the current product portfolio and advisory practice clearly. Help a pr
 5. Final design: replace description-heavy portfolio presentation with approved evidence, then verify desktop, mobile, keyboard access, reduced motion and enlarged text.
 
 ## Boundaries
-- Existing outbound product links were deliberately removed in commit 99be4fd; retain that decision.
+- Outbound product links were removed in commit 99be4fd and restored in December 2026 at the owner's request for brandsprk.io, placepulse.io, plymio.com and ainavigator.info. SalesX stays unlinked while in private preview.
+- Danish (/da/) pages were retired in December 2026; English and Arabic (/ar/) are the supported languages.
 - Do not describe demonstration scenarios as customer deployments or imply customer endorsement.
 - Do not expose confidential product documents or decks.
 - Leave Athena, booking, contact worker and existing blog routes intact.
