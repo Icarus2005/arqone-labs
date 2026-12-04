@@ -74,28 +74,68 @@
 </header>
 
 <main id="main">
-    <section class="grid-bg border-b">
-        <div class="wrap section" style="display:flex;flex-wrap:wrap;gap:64px;align-items:center;padding-top:96px;padding-bottom:96px">
-            <div style="flex:1 1 600px;min-width:0">
-                <p class="eyebrow">Applied AI studio · Based in Dubai · Working across the Gulf and Europe</p>
-                <h1 class="h-hero">We build the AI systems mid-size companies <span class="accent">run on.</span></h1>
-                <p class="lead mt-m">We find where AI pays back in your operation, build the agents and workflows that capture it, and train the leaders who own the result. We also build and run our own AI products, with the same team and the same standards.</p>
-                <div class="actions" style="margin-top:40px">
-                    <a class="btn btn--accent btn--lg" href="https://calendly.com/piero-ainavigator" target="_blank" rel="noopener">Book a 30-minute call</a>
-                    <a class="link-under" href="#athena">Take the 15-minute AI assessment →</a>
+    <section class="hero-plan grid-bg border-b">
+        <div class="wrap">
+            <div class="hero-plan__top">
+                <div class="hero-plan__head">
+                    <p class="eyebrow">Applied AI studio · Based in Dubai · Working across the Gulf and Europe</p>
+                    <h1 class="h-hero hero-plan__title">AI agents at work in every room <span class="accent">of your business.</span></h1>
+                </div>
+                <div class="hero-plan__intro">
+                    <p class="lead">We map how your company runs, then build agents for the rooms where work piles up. Your people stay in charge of every handover.</p>
+                    <div class="actions mt-s">
+                        <a class="btn btn--accent btn--lg" href="https://calendly.com/piero-ainavigator" target="_blank" rel="noopener">Book a 30-minute call</a>
+                        <a class="link-under" href="#athena">Take the 15-minute assessment →</a>
+                    </div>
                 </div>
             </div>
-            <figure class="fig" style="flex:1 1 400px;min-width:0">
-                <div class="fig-head m"><span>Fig. 1 — Enquiry-to-booking agent</span><span>Rev. B</span></div>
-                <ol class="fig-steps">
-                    <li><div class="m">A-01 · Intake</div><p>Enquiry arrives by web form, email or WhatsApp.</p></li>
-                    <li><div class="m">A-02 · Qualify</div><p>Agent checks property, intent and timeline against your criteria.</p></li>
-                    <li><div class="m">A-03 · Follow up</div><p>Answers questions and chases silence on your schedule.</p></li>
-                    <li><div class="m">A-04 · Book</div><p>Confirms the valuation slot in your calendar.</p></li>
-                    <li><div class="m">A-05 · Hand over</div><p>Exceptions go to a named person, with full context, in your CRM.</p></li>
-                </ol>
-                <figcaption>Specified for a property services client in Northern Europe.</figcaption>
-            </figure>
+            <div class="plan-caption m"><span>Plan — level 01 · your company, with agents installed · illustrative</span><span>Click a room · scale 1:100</span></div>
+            <div class="plan" id="plan" role="group" aria-label="Floor plan of a company with AI agents in six departments">
+                <div class="plan__corridor" aria-hidden="true"><span class="m">Corridor · every handover logged · people step in where it matters</span></div>
+            <button type="button" class="room room--top" aria-pressed="true" data-name="Front desk" data-log="Front desk · enquiry answered and qualified" data-hand="Hands unusual requests to a named person.">
+                <span class="m room__num">01 · Front desk</span>
+                <span class="d room__title">Every enquiry answered</span>
+                <span class="room__text">Web, email and WhatsApp, any hour. Qualified against your rules.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="room room--top" aria-pressed="false" data-name="Sales" data-log="Sales · follow-up sent to an open lead" data-hand="Hands warm leads to your sales team with the full history.">
+                <span class="m room__num">02 · Sales</span>
+                <span class="d room__title">No lead left waiting</span>
+                <span class="room__text">Follows up on your schedule, in your tone. Books the meeting.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="room room--top room--end" aria-pressed="false" data-name="Bookings" data-log="Bookings · appointment confirmed, calendar updated" data-hand="Hands clashes and special requests to the coordinator.">
+                <span class="m room__num">03 · Bookings</span>
+                <span class="d room__title">Calendars that fill themselves</span>
+                <span class="room__text">Offers real slots, confirms, reminds and reschedules.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="room room--bottom" aria-pressed="false" data-name="Finance" data-log="Finance · invoice posted, one exception flagged" data-hand="Hands every exception to finance for review.">
+                <span class="m room__num">04 · Finance</span>
+                <span class="d room__title">Documents read once</span>
+                <span class="room__text">Invoices and forms extracted, checked and posted.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="room room--bottom" aria-pressed="false" data-name="Operations" data-log="Operations · weekly report drafted for review" data-hand="Hands the draft to its owner before anything is sent.">
+                <span class="m room__num">05 · Operations</span>
+                <span class="d room__title">Reports that write themselves</span>
+                <span class="room__text">Data pulled, reconciled and drafted on schedule.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="room room--bottom room--end" aria-pressed="false" data-name="Knowledge" data-log="Knowledge · policy question answered with a source" data-hand="Hands gaps in the documentation to the policy owner.">
+                <span class="m room__num">06 · Knowledge</span>
+                <span class="d room__title">Answers with sources</span>
+                <span class="room__text">Staff questions answered from approved policies.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+                <span class="agent agent--1" aria-hidden="true"></span>
+                <span class="agent agent--2" aria-hidden="true"></span>
+                <span class="agent agent--3" aria-hidden="true"></span>
+            </div>
+            <div class="plan-status">
+                <span class="plan-status__log"><span class="m plan-live">● Live</span><span id="plan-log">Front desk · enquiry answered and qualified</span></span>
+                <span id="plan-detail" aria-live="polite">Front desk: Hands unusual requests to a named person.</span>
+            </div>
         </div>
     </section>
 
@@ -309,6 +349,7 @@
 </footer>
 
 <script src="/assets/site.js" defer></script>
+<script src="/assets/hero-plan.js" defer></script>
 
 <!-- ATHENA - ElevenLabs JS SDK -->
 <script type="module">

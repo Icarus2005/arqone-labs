@@ -50,28 +50,68 @@
 </header>
 
 <main id="main">
-    <section class="grid-bg border-b">
-        <div class="wrap section" style="display:flex;flex-wrap:wrap;gap:64px;align-items:center;padding-top:96px;padding-bottom:96px">
-            <div style="flex:1 1 600px;min-width:0">
-                <p class="eyebrow">استوديو للذكاء الاصطناعي التطبيقي · مقرّه دبي · نعمل في الخليج وأوروبا</p>
-                <h1 class="h-hero">نبني أنظمة الذكاء الاصطناعي التي <span class="accent">تعتمد عليها</span> الشركات المتوسطة.</h1>
-                <p class="lead mt-m">نحدّد أين يحقق الذكاء الاصطناعي عائدًا في عملياتكم، ونبني الوكلاء ومسارات العمل التي تحقق هذا العائد، وندرّب القادة المسؤولين عن النتيجة. كما نبني منتجاتنا الخاصة في الذكاء الاصطناعي ونشغّلها، بالفريق نفسه والمعايير نفسها.</p>
-                <div class="actions" style="margin-top:40px">
-                    <a class="btn btn--accent btn--lg" href="https://calendly.com/piero-ainavigator" target="_blank" rel="noopener">احجز مكالمة لمدة 30 دقيقة</a>
-                    <a class="link-under" href="#athena">ابدأ تقييم الذكاء الاصطناعي في 15 دقيقة ←</a>
+    <section class="hero-plan grid-bg border-b">
+        <div class="wrap">
+            <div class="hero-plan__top">
+                <div class="hero-plan__head">
+                    <p class="eyebrow">استوديو للذكاء الاصطناعي التطبيقي · مقرّه دبي · نعمل في الخليج وأوروبا</p>
+                    <h1 class="h-hero hero-plan__title">وكلاء ذكاء اصطناعي يعملون <span class="accent">في كل قسم من أقسام شركتك.</span></h1>
+                </div>
+                <div class="hero-plan__intro">
+                    <p class="lead">نرسم طريقة عمل شركتك، ثم نبني وكلاء للأقسام التي يتراكم فيها العمل. ويبقى فريقك مسؤولًا عن كل عملية تسليم.</p>
+                    <div class="actions mt-s">
+                        <a class="btn btn--accent btn--lg" href="https://calendly.com/piero-ainavigator" target="_blank" rel="noopener">احجز مكالمة لمدة 30 دقيقة</a>
+                        <a class="link-under" href="#athena">ابدأ تقييم الذكاء الاصطناعي في 15 دقيقة ←</a>
+                    </div>
                 </div>
             </div>
-            <figure class="fig" style="flex:1 1 400px;min-width:0">
-                <div class="fig-head m"><span>الشكل 1 — وكيل من الاستفسار إلى الحجز</span><span>مراجعة <bdi>B</bdi></span></div>
-                <ol class="fig-steps">
-                    <li><div class="m"><bdi>A-01</bdi> · الاستقبال</div><p>يصل الاستفسار عبر نموذج الموقع أو البريد الإلكتروني أو واتساب.</p></li>
-                    <li><div class="m"><bdi>A-02</bdi> · التأهيل</div><p>يتحقق الوكيل من العقار ونية العميل وجدوله الزمني وفق معاييركم.</p></li>
-                    <li><div class="m"><bdi>A-03</bdi> · المتابعة</div><p>يجيب عن الأسئلة ويتابع من توقّف عن الرد وفق الجدول الذي تحددونه.</p></li>
-                    <li><div class="m"><bdi>A-04</bdi> · الحجز</div><p>يؤكد موعد التقييم في تقويمكم.</p></li>
-                    <li><div class="m"><bdi>A-05</bdi> · التسليم</div><p>تُحال الحالات الاستثنائية إلى موظف محدّد مع السياق الكامل في نظام إدارة العملاء.</p></li>
-                </ol>
-                <figcaption>صُمّم لعميل في قطاع الخدمات العقارية في شمال أوروبا.</figcaption>
-            </figure>
+            <div class="plan-caption m"><span>المخطط — الطابق 01 · شركتك بعد تركيب الوكلاء · للتوضيح</span><span>اضغط على أي قسم · مقياس 1:100</span></div>
+            <div class="plan" id="plan" role="group" aria-label="مخطط شركة فيها وكلاء ذكاء اصطناعي في ستة أقسام">
+                <div class="plan__corridor" aria-hidden="true"><span class="m">الممر · كل عملية تسليم مسجّلة · يتدخل فريقك حيث يلزم</span></div>
+            <button type="button" class="room room--top" aria-pressed="true" data-name="الاستقبال" data-log="الاستقبال · تم الرد على استفسار وتأهيله" data-hand="يحيل الطلبات غير المعتادة إلى موظف محدّد.">
+                <span class="m room__num">01 · الاستقبال</span>
+                <span class="d room__title">كل استفسار يحصل على رد</span>
+                <span class="room__text">عبر الموقع والبريد وواتساب، في أي وقت. ويُؤهَّل وفق قواعدكم.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="room room--top" aria-pressed="false" data-name="المبيعات" data-log="المبيعات · أُرسلت متابعة إلى عميل محتمل" data-hand="يحيل العملاء الجاهزين إلى فريق المبيعات مع السجل الكامل.">
+                <span class="m room__num">02 · المبيعات</span>
+                <span class="d room__title">لا عميل محتمل ينتظر</span>
+                <span class="room__text">يتابع وفق جدولكم وبأسلوبكم، ويحجز الاجتماع.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="room room--top room--end" aria-pressed="false" data-name="الحجوزات" data-log="الحجوزات · تأكيد موعد وتحديث التقويم" data-hand="يحيل التعارضات والطلبات الخاصة إلى المنسّق.">
+                <span class="m room__num">03 · الحجوزات</span>
+                <span class="d room__title">تقويم يمتلئ تلقائيًا</span>
+                <span class="room__text">يعرض المواعيد المتاحة فعلًا، ويؤكد ويذكّر ويعيد الجدولة.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="room room--bottom" aria-pressed="false" data-name="المالية" data-log="المالية · ترحيل فاتورة وتعليم استثناء واحد" data-hand="يحيل كل استثناء إلى فريق المالية للمراجعة.">
+                <span class="m room__num">04 · المالية</span>
+                <span class="d room__title">المستندات تُقرأ مرة واحدة</span>
+                <span class="room__text">تُستخرج الفواتير والنماذج وتُدقَّق وتُرحَّل.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="room room--bottom" aria-pressed="false" data-name="العمليات" data-log="العمليات · صياغة مسودة التقرير الأسبوعي للمراجعة" data-hand="يسلّم المسودة إلى مسؤولها قبل إرسال أي شيء.">
+                <span class="m room__num">05 · العمليات</span>
+                <span class="d room__title">تقارير تُكتب تلقائيًا</span>
+                <span class="room__text">تُجمع البيانات وتُطابَق وتُصاغ في موعدها.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="room room--bottom room--end" aria-pressed="false" data-name="المعرفة" data-log="المعرفة · الإجابة عن سؤال حول سياسة مع ذكر المصدر" data-hand="يحيل الثغرات في الوثائق إلى مالك السياسة.">
+                <span class="m room__num">06 · المعرفة</span>
+                <span class="d room__title">إجابات مع مصادرها</span>
+                <span class="room__text">يجيب عن أسئلة الموظفين من السياسات المعتمدة.</span>
+                <span class="room__door" aria-hidden="true"></span>
+            </button>
+                <span class="agent agent--1" aria-hidden="true"></span>
+                <span class="agent agent--2" aria-hidden="true"></span>
+                <span class="agent agent--3" aria-hidden="true"></span>
+            </div>
+            <div class="plan-status">
+                <span class="plan-status__log"><span class="m plan-live">● مباشر</span><span id="plan-log">الاستقبال · تم الرد على استفسار وتأهيله</span></span>
+                <span id="plan-detail" aria-live="polite">الاستقبال: يحيل الطلبات غير المعتادة إلى موظف محدّد.</span>
+            </div>
         </div>
     </section>
 
@@ -268,5 +308,6 @@
     </div>
 </footer>
 <script src="/assets/site.js" defer></script>
+<script src="/assets/hero-plan.js" defer></script>
 </body>
 </html>
